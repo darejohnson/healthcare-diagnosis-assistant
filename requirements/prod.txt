@@ -1,0 +1,9 @@
+# API Server
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+python-multipart>=0.0.6
+
+# Monitoring & Evaluation
+ragas>=0.1.0      # RAG evaluation framework
+datasets>=2.0.0   # Required by ragas for evaluation datasets
+

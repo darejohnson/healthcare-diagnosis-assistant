@@ -1,0 +1,15 @@
+# Core LLM & API Clients
+openai>=1.6.0
+google-genai>=0.3.0
+
+# Environment & Config Management
+python-dotenv>=1.0.0
+pydantic>=2.5.0  # For robust data validation
+pydantic-settings>=2.0.0  # For advanced config management
+
+# Async/HTTP Utilities
+tenacity>=8.0.0  # For retrying operations
+
+# Data Processing
+pypdf>=4.0.0  # PDF parsing for medical guidelines
+chromadb>=0.4.22  # Local vector database

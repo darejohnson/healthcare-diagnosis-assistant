@@ -1,0 +1,27 @@
+[
+  {
+    "question": "At what blood pressure threshold does WHO recommend initiating pharmacological treatment for adults with a confirmed diagnosis of hypertension?",
+    "reference": "WHO recommends initiating pharmacological antihypertensive treatment for individuals with a confirmed diagnosis of hypertension and systolic blood pressure of ≥140 mmHg or diastolic blood pressure of ≥90 mmHg. This is a strong recommendation based on moderate- to high-certainty evidence.",
+    "context_keywords": ["threshold", "initiation", "140 mmHg", "90 mmHg", "strong recommendation"]
+  },
+  {
+    "question": "What are the three drug classes recommended by WHO as first-line agents for treating hypertension in adults?",
+    "reference": "WHO recommends the use of drugs from any of the following three classes as initial treatment: (1) thiazide and thiazide-like agents, (2) angiotensin-converting enzyme inhibitors (ACEis) or angiotensin-receptor blockers (ARBs), and (3) long-acting dihydropyridine calcium channel blockers (CCBs). This is a strong recommendation based on high-certainty evidence.",
+    "context_keywords": ["first-line", "thiazide", "ACEi", "ARB", "CCB", "dihydropyridine"]
+  },
+  {
+    "question": "What is the target blood pressure treatment goal for patients with hypertension who have no comorbidities, and how does it differ for patients with known cardiovascular disease?",
+    "reference": "WHO recommends a target blood pressure treatment goal of <140/90 mmHg for all patients with hypertension without comorbidities (strong recommendation, moderate-certainty evidence). For patients with hypertension and known cardiovascular disease (CVD), WHO recommends a lower target systolic blood pressure of <130 mmHg (strong recommendation, moderate-certainty evidence). For high-risk patients with high CVD risk, diabetes mellitus, or chronic kidney disease, WHO suggests a target systolic blood pressure of <130 mmHg (conditional recommendation, moderate-certainty evidence).",
+    "context_keywords": ["target", "140/90", "130 mmHg", "comorbidities", "cardiovascular disease"]
+  },
+  {
+    "question": "Does WHO require laboratory testing before starting pharmacological treatment for hypertension?",
+    "reference": "WHO suggests obtaining tests to screen for comorbidities and secondary hypertension when starting pharmacological therapy, but only when testing does not delay or impede starting treatment (conditional recommendation, low-certainty evidence). Suggested tests include serum electrolytes and creatinine, lipid panel, HbA1C or fasting glucose, urine dipstick, and electrocardiogram (ECG). In low-resourced areas where testing may not be possible, treatment should not be delayed, and testing can be done subsequently. Long-acting dihydropyridine CCBs are noted as more suitable for initiation without testing compared to diuretics or ACEi/ARBs.",
+    "context_keywords": ["laboratory testing", "conditional", "not delay", "low-resourced", "electrolytes", "creatinine"]
+  },
+  {
+    "question": "What is WHO's recommendation on combination therapy versus monotherapy for initial hypertension treatment?",
+    "reference": "WHO suggests combination therapy, preferably with a single-pill combination (to improve adherence and persistence), as an initial treatment for adults with hypertension requiring pharmacological treatment. This is a conditional recommendation based on moderate-certainty evidence. The medications used in combination should be chosen from the three recommended drug classes: diuretics (thiazide or thiazide-like), ACEis/ARBs, and long-acting dihydropyridine CCBs. Combination therapy may be especially valuable when baseline blood pressure is ≥20/10 mmHg higher than the target. Single-pill combination therapy was found to improve medication adherence by 8–14% based on medication possession ratio, and persistence was twice as likely compared to free-equivalent components.",
+    "context_keywords": ["combination therapy", "single-pill", "adherence", "persistence", "conditional recommendation"]
+  }
+]
